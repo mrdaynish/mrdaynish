@@ -60,17 +60,22 @@ I'm passionate about *offensive security*, understanding how systems fail and tr
 <details>
 <summary><strong>What I’m practicing right now</strong></summary>
 
-- $\color{red}{\textsf{Web security}}$ · Comparing what different roles can view and modify in a lab.
-- $\color{red}{\textsf{Network assessment}}$ · Checking whether two scans covered the same services before drawing conclusions.
-- $\color{red}{\textsf{Python}}$ · Making repeatable checks for changes in saved assessment data.
-- $\color{red}{\textsf{AI automation}}$ · Turning sample assessment notes into structured checklists and checking the output for omissions.
-- $\color{red}{\textsf{Agentic coding}}$ · Using coding agents to draft small changes, then reviewing the diff and running tests.
-- $\color{red}{\textsf{AI red teaming}}$ · Testing how lab assistants handle conflicting instructions and protect fictional sensitive data.
+<p><img src="assets/focus-0.png" width="180" align="middle" alt="Web security"> &nbsp; Comparing what different roles can view and modify in a lab.</p>
+
+<p><img src="assets/focus-1.png" width="180" align="middle" alt="Network assessment"> &nbsp; Checking whether two scans covered the same services before drawing conclusions.</p>
+
+<p><img src="assets/focus-2.png" width="180" align="middle" alt="Python"> &nbsp; Making repeatable checks for changes in saved assessment data.</p>
+
+<p><img src="assets/focus-3.png" width="180" align="middle" alt="AI automation"> &nbsp; Turning sample assessment notes into structured checklists and checking the output for omissions.</p>
+
+<p><img src="assets/focus-4.png" width="180" align="middle" alt="Agentic coding"> &nbsp; Using coding agents to draft small changes, then reviewing the diff and running tests.</p>
+
+<p><img src="assets/focus-5.png" width="180" align="middle" alt="AI red teaming"> &nbsp; Testing how lab assistants handle conflicting instructions and protect fictional sensitive data.</p>
 
 </details>
 
 <p align="center">
-  <a href="https://mrdaynish.github.io/mrdaynish/wisdom.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wisdom.png"><img src="assets/wisdom.gif" width="300" alt="Gift → Open the slider"></picture></a>
+  <a href="https://mrdaynish.github.io/mrdaynish/wisdom.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wisdom.png"><img src="assets/wisdom.gif" width="300" alt="Open gift · Click or tap"></picture></a>
 </p>
 
 <h2><img src="assets/connect.png" width="248" alt="Connect with me"></h2>

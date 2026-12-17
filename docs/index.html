@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A gift of wisdom · Mohammad Danish</title>
+<style>
+body{margin:0;background:#081224;color:#eff7ff;min-height:100svh;display:grid;place-items:center;font:16px system-ui}
+main{text-align:center;width:min(86vw,760px);padding:38px 0}
+a{color:#7ce6ff;text-decoration:none;font:600 14px monospace;letter-spacing:.1em}
+#present{text-align:center;padding:24px 0 32px;clear:both}
+#present .track{position:relative;display:block;margin:auto;width:min(300px,100%);height:60px;box-sizing:border-box;border:1px solid #54cfe9;border-radius:40px;background:#09182d;color:#f5faff;user-select:none;--p:0%;--label:1}
+.track:focus-within{outline:3px solid #ab96ff;outline-offset:4px}
+#present .track b{display:flex;gap:9px;align-items:center;justify-content:center;height:100%;font:bold 20px system-ui;opacity:var(--label)}
+.track em{position:absolute;right:20px;top:14px;color:#65e2ff;font:24px monospace;letter-spacing:-3px}
+.track .rail{position:absolute;inset:5px 53px 5px 5px}
+.track .thumb{position:absolute;left:var(--p);display:grid;place-items:center;width:48px;height:48px;background:#65e2ff;color:#071831;border-radius:50%;font:bold 26px system-ui;box-shadow:0 0 15px #65e2ff38}
+#gift{opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:grab;touch-action:pan-y;direction:ltr}
+#gift:active{cursor:grabbing}
+#hint{color:#a6bcd6;font:14px system-ui;margin-top:14px}
+#advice{margin:24px auto 0;max-width:630px;text-wrap:balance;overflow-wrap:anywhere;color:#e1f8ff;font:italic clamp(23px,4vw,36px)/1.4 Georgia,serif}
+#advice:empty{display:none}
+@media(prefers-reduced-motion:no-preference){.thumb span{animation:nudge 2s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(4px)}}}
+#gift{appearance:none;-webkit-appearance:none}
+#gift::-webkit-slider-thumb{-webkit-appearance:none;width:58px;height:58px}
+#gift::-moz-range-thumb{width:58px;height:58px;border:0}
+#present [hidden]{display:none!important}
+#present #advice{margin:0 auto}
+@media(prefers-reduced-motion:no-preference){
+ #advice:not(:empty){animation:giftIn .36s ease-out}
+ @keyframes giftIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+.practicegrid{margin:16px auto 4px;display:grid;grid-template-columns:repeat(2,minmax(0,330px));gap:5px;justify-content:center}
+.practicegrid img{width:100%}
+@media(max-width:650px){.practicegrid{grid-template-columns:minmax(0,366px)}}
+#present .parcel{position:relative;isolation:isolate;width:min(93%,540px);margin:72px auto 8px;box-sizing:border-box;border-radius:10px 10px 24px 24px;background:linear-gradient(90deg,transparent 44%,#ff6596 44%,#ff9ab0 56%,transparent 56%),repeating-linear-gradient(120deg,#6045c9 0 16px,#704fdb 16px 32px);padding:46px clamp(14px,4vw,30px) 28px;box-shadow:0 18px 46px #4e2c993b,inset 0 -5px #301a7d55}
+.parcel .lid{position:absolute;top:-8px;left:-2.5%;width:105%;height:36px;border-radius:10px;background:linear-gradient(90deg,transparent 44%,#ff5588 44%,#ff9ab0 56%,transparent 56%),linear-gradient(#b099ff,#8668f8);box-shadow:0 6px 0 #35217455,inset 0 2px #ffffff50}
+.parcel .bow{position:absolute;top:-66px;left:50%;transform:translateX(-50%);width:154px;height:72px;overflow:visible}
+#present .parcel #advice{position:relative;border:2px solid #fff9ec;border-radius:15px;padding:34px clamp(13px,3vw,28px) 28px;background:#fff7df;color:#35204f;box-shadow:0 6px 0 #35217450;font:italic clamp(20px,3.4vw,29px)/1.42 Georgia,serif}
+#present .parcel #advice::before{content:'✦  ✧  ✦';display:block;color:#c74470;font:17px/1 system-ui;letter-spacing:5px;margin:-15px 0 12px}
+.parcel .stars{position:absolute;color:#ffcf52;top:-50px;font:26px/1 system-ui;left:8%;text-shadow:15px -17px #62e6ff}
+.parcel .stars.right{left:auto;right:8%;text-shadow:-19px -20px #ff7fa6}
+@media(prefers-reduced-motion:no-preference){
+.parcel{animation:unwrap .55s cubic-bezier(.22,1.4,.54,1)}
+.parcel .stars{animation:scatter .85s ease-out}
+#present .parcel #advice{animation:giftIn .4s .24s backwards}
+@keyframes unwrap{0%{opacity:0;transform:translateY(17px) scale(.76) rotate(-3deg)}100%{opacity:1;transform:none}}
+@keyframes scatter{from{opacity:0;transform:translateY(42px) scale(.25) rotate(-45deg)}to{opacity:1;transform:none}}
+}
+#present .parcel .signed-note{position:relative;background:#fff7df;border:2px solid #fff9ec;border-radius:15px;box-shadow:0 6px 0 #35217450;padding:0 0 21px}
+#present .parcel .signed-note #advice{background:none;box-shadow:none;border:0;padding-bottom:0;animation:none}
+#present .parcel .signature{width:fit-content;margin:17px auto 0;padding-top:12px;border-top:1px solid #dc9f99;color:#9f2453;text-align:center;font:600 clamp(15px,3.6vw,18px)/1.45 system-ui,sans-serif;letter-spacing:.035em}
+@media(prefers-reduced-motion:no-preference){#present .signed-note{animation:giftIn .4s .24s backwards}#present .signature{animation:giftIn .35s .55s backwards}}
+</style><main><a href="https://github.com/mrdaynish/world.wisdom">world.wisdom</a><section id="present">
+<label class="track">
+<b aria-hidden="true"><svg width="24" height="24" fill="none" stroke="#65e2ff" stroke-width="1.8" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 11h18v11H3Z M1 7h22v4H1Z M12 7v15M12 7C-4 7 7-7 12 7C28 7 17-7 12 7"/></svg>Gift</b>
+<em aria-hidden="true">›››</em><div class="rail" aria-hidden="true"><div class="thumb"><span>→</span></div></div>
+<input id="gift" autocomplete="off" type="range" min="0" max="100" step="1" value="0" aria-label="Slide right for a gift of wisdom" aria-describedby="hint">
+</label>
+<div id="hint">Drag the arrow to the right or press Enter</div>
+<div class="parcel" hidden>
+<div class="lid" aria-hidden="true"></div>
+<svg class="bow" viewBox="0 0 154 72" aria-hidden="true">
+<path fill="#ce2c69" d="M77 55Q28 -33 7 22Q-10 68 77 62Q164 68 147 22Q126 -33 77 55"/>
+<path fill="#ff729c" d="M77 55Q28 -33 7 22Q0 35 8 49Q10 2 77 61Q144 2 146 49Q154 35 147 22Q126 -33 77 55"/>
+<path fill="#ff5589" d="M76 54Q55 74 29 72L40 83L33 99Q70 90 77 62Q84 90 121 99L114 83L125 72Q99 74 78 54"/>
+<rect x="60" y="39" width="34" height="30" rx="11" fill="#ff91aa" stroke="#ff4d82" stroke-width="3"/>
+</svg>
+<span class="stars" aria-hidden="true">✦</span><span class="stars right" aria-hidden="true">✦</span>
+<div class="signed-note"><p id="advice" aria-live="polite" dir="auto"></p>
+<div class="signature" dir="ltr">❤️ mrdaynish ❤️</div></div>
+</div>
+
+</section><noscript>Enable JavaScript to open the gift.</noscript></main><script>(()=>{
+ const next=document.querySelector('#gift'), line=document.querySelector('#advice');
+ // Offline slips from https://api.adviceslip.com/advice/{id}
+ const local=[
+  [5,"If you have the chance, take it!"],
+  [99,"Learn from your mistakes."],
+  [1,"Remember that spiders are more afraid of you, than you are of them."],
+  [200,"Sarcasm is the lowest form of wit. Employ correctly with apt timing."],
+  [202,"Never waste an opportunity to tell someone you love them."],
+  [184,"You can fail at what you don't want. So you might as well take a chance on doing what you love."],
+  [211,'No "brand" is your friend.']
+ ].map(pair=>pair[1]);
+ let previous='',pending='',busy=false,after=0,bag=[];
+ try{ previous=sessionStorage.getItem('world.wisdom.last')||'' }catch{}
+ async function fill(){
+  if(busy||pending||Date.now()<after)return;
+  busy=true;after=Date.now()+2200;
+  let timer;
+  try{
+   const controller=new AbortController();
+   timer=setTimeout(()=>controller.abort(),5000);
+   const response=await fetch('https://api.adviceslip.com/advice',{cache:'no-store',signal:controller.signal});
+   if(!response.ok)return;
+   const data=await response.json();
+   const value=data?.slip?.advice;
+   if(typeof value==='string' && value.trim() && value.trim()!==previous)pending=value.trim();
+  }catch{}finally{clearTimeout(timer);busy=false}
+ }
+ function pick(){
+  if(!bag.length){
+   bag=local.slice();
+   for(let i=bag.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [bag[i],bag[j]]=[bag[j],bag[i]];
+   }
+  }
+  let value=pending;pending='';
+  if(!value||value===previous){
+   if(bag[bag.length-1]===previous)bag.unshift(bag.pop());
+   value=bag.pop();
+   if(value===previous)return pick();
+  }
+  previous=value;
+  try{ sessionStorage.setItem('world.wisdom.last',value) }catch{}
+  line.closest(".parcel").hidden=false;line.textContent=value;
+ }
+ const hint=document.querySelector('#hint');
+ let locked=false,drag=false;
+ const track=next.parentElement;
+ function paint(){
+  track.style.setProperty('--p',next.value+'%');
+  track.style.setProperty('--label',Math.max(0,1-Math.max(0,next.value-12)/18));
+ }
+ function reset(){
+  next.value=0;paint();locked=false;
+ }
+ function finish(){
+  if(locked)return;
+  drag=false;
+  if(Number(next.value)<92){reset();return}
+  locked=true;
+  next.disabled=true;
+  track.hidden=true;
+  hint.hidden=true;
+  pick();
+ }
+ function startVisit(){
+  drag=false;reset();next.disabled=false;
+  line.closest(".parcel").hidden=true;line.textContent='';
+  track.hidden=false;hint.hidden=false;
+  fill();
+ }
+ window.addEventListener('pageshow',event=>{if(event.persisted)startVisit()});
+ next.addEventListener('pointerdown',()=>{if(!locked)drag=true});
+ next.addEventListener('pointercancel',()=>{if(!locked){drag=false;reset()}});
+ next.addEventListener('input',()=>{if(locked)next.value=100;paint()});
+ next.addEventListener('change',()=>{if(drag||Number(next.value)>=92)finish()});
+ next.addEventListener('pointerup',()=>setTimeout(()=>{if(drag)finish()},0));
+ next.addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!locked&&!e.repeat){next.value=100;finish()}}
+ });
+ startVisit();
+})();
+</script></html>
