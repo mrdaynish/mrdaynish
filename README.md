@@ -58,7 +58,9 @@ I study how web applications and networks fail. In my lab, I test what different
 </p>
 
 <details>
-<summary align="center"><img src="assets/practice-heading.png" width="310" align="middle" alt="What I’m practicing right now"></summary>
+<summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/practice-heading.png"><img src="assets/practice-heading.png" width="310" align="middle" alt="What I’m practicing right now"></picture></summary>
+
+<br>
 
 <p><img src="assets/learning-0.png" width="156" align="middle" alt="Web security"> &nbsp;Compare what different user roles can access.</p>
 <p><img src="assets/learning-1.png" width="156" align="middle" alt="Network assessment"> &nbsp;Check scan coverage before comparing results.</p>
@@ -73,6 +75,8 @@ I study how web applications and networks fail. In my lab, I test what different
 
 <details>
 <summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/open-gift.png"><img src="assets/open-gift.gif" align="middle" width="204" alt="Open gift"></picture></summary>
+
+<br>
 
 <p align="center">
   <img src="https://mrdaynish-wisdom.itzmastersbot.workers.dev/api/wisdom.svg" width="480" alt="A little wisdom from mrdaynish">
