@@ -28,7 +28,7 @@
 
 I'm **Mohammad Danish**, an **INE eJPT-certified** cybersecurity student pursuing a **BCA in Cybersecurity** at Parul University, India.
 
-I'm passionate about *offensive security*, understanding how systems fail and translating security findings into actionable recommendations.
+I study how web applications and networks fail. In my lab, I test what different users can access, document the evidence, and explain how to fix the issue and verify the fix.
 
 <br clear="all">
 
@@ -38,7 +38,7 @@ I'm passionate about *offensive security*, understanding how systems fail and tr
 
 <img src="assets/tag2.png" width="128" align="middle" alt="Exploring"> AI Red Teaming, Agentic Coding & Prompt Engineering
 
-<img src="assets/tag3.png" width="128" align="middle" alt="Building"> Open-source cybersecurity tools and security automation
+<img src="assets/tag3.png" width="128" align="middle" alt="Building"> Open-source tools for tracking security findings, evidence and retests
 
 <img src="assets/tag4.png" width="128" align="middle" alt="Career goal"> Junior Penetration Tester | VAPT Analyst
 
@@ -58,25 +58,29 @@ I'm passionate about *offensive security*, understanding how systems fail and tr
 </p>
 
 <details>
-<summary><strong>What I’m practicing right now</strong></summary>
+<summary align="center"><img src="assets/practice-heading.png" width="310" align="middle" alt="What I’m practicing right now"></summary>
 
-<p><img src="assets/focus-0.png" width="180" align="middle" alt="Web security"> &nbsp; Comparing what different roles can view and modify in a lab.</p>
-
-<p><img src="assets/focus-1.png" width="180" align="middle" alt="Network assessment"> &nbsp; Checking whether two scans covered the same services before drawing conclusions.</p>
-
-<p><img src="assets/focus-2.png" width="180" align="middle" alt="Python"> &nbsp; Making repeatable checks for changes in saved assessment data.</p>
-
-<p><img src="assets/focus-3.png" width="180" align="middle" alt="AI automation"> &nbsp; Turning sample assessment notes into structured checklists and checking the output for omissions.</p>
-
-<p><img src="assets/focus-4.png" width="180" align="middle" alt="Agentic coding"> &nbsp; Using coding agents to draft small changes, then reviewing the diff and running tests.</p>
-
-<p><img src="assets/focus-5.png" width="180" align="middle" alt="AI red teaming"> &nbsp; Testing how lab assistants handle conflicting instructions and protect fictional sensitive data.</p>
+<p><img src="assets/learning-0.png" width="156" align="middle" alt="Web security"> &nbsp;Compare what different user roles can access.</p>
+<p><img src="assets/learning-1.png" width="156" align="middle" alt="Network assessment"> &nbsp;Check scan coverage before comparing results.</p>
+<p><img src="assets/learning-2.png" width="156" align="middle" alt="Python"> &nbsp;Automate checks on saved assessments.</p>
+<p><img src="assets/learning-3.png" width="156" align="middle" alt="AI automation"> &nbsp;Turn notes into checklists and flag missing steps.</p>
+<p><img src="assets/learning-4.png" width="156" align="middle" alt="Agentic coding"> &nbsp;Review code changes and run tests.</p>
+<p><img src="assets/learning-5.png" width="156" align="middle" alt="AI red teaming"> &nbsp;Test conflicting instructions and privacy in a lab.</p>
 
 </details>
 
+<br>
+
+<details>
+<summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/open-gift.png"><img src="assets/open-gift.gif" align="middle" width="204" alt="Open gift"></picture></summary>
+
 <p align="center">
-  <a href="https://mrdaynish.github.io/mrdaynish/wisdom.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wisdom.png"><img src="assets/wisdom.gif" width="300" alt="Open gift · Click or tap"></picture></a>
+  <img src="https://mrdaynish-wisdom.itzmastersbot.workers.dev/api/wisdom.svg" width="480" alt="A little wisdom from mrdaynish">
 </p>
+
+</details>
+
+<br>
 
 <h2><img src="assets/connect.png" width="248" alt="Connect with me"></h2>
 
